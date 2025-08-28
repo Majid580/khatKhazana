@@ -15,6 +15,9 @@ export default function Footer() {
         backgroundRepeat: "repeat", // tile the parchment
         backgroundSize: "auto", // no zoom; use the image's native size
         backgroundPosition: "center top",
+        fontFamily: "Philosopher, sans-serif",
+
+        textTransform: "capitalize",
       }}
     >
       {/* lighter overlay so texture remains visible */}

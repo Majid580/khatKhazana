@@ -2,6 +2,7 @@ import React from "react";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
+import ContactUs from "./components/ContactUs";
 
 // Simple placeholders – replace with your real pages
 const Page = ({ title }) => (
@@ -24,7 +25,7 @@ export default function App() {
           path="/featured"
           element={<Page title="Featured letters & Photographs" />}
         />
-        <Route path="/contact" element={<Page title="Contact Us" />} />
+        <Route path="/contact" element={<ContactUs title="ContactUs" />} />
         <Route path="/submission" element={<Page title="Submission" />} />
         <Route path="/shop" element={<Page title="Shop" />} />
       </Routes>
