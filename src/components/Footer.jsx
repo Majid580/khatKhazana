@@ -11,12 +11,11 @@ export default function Footer() {
     <footer
       className="relative text-black bg-center overflow-x-hidden"
       style={{
-        backgroundImage: "url('/images/footer-bg.png')", // put your file in /public/images/
-        backgroundRepeat: "repeat", // tile the parchment
-        backgroundSize: "auto", // no zoom; use the image's native size
+        backgroundImage: "url('/images/footer-bg.png')",
+        backgroundRepeat: "repeat",
+        backgroundSize: "auto",
         backgroundPosition: "center top",
         fontFamily: "Philosopher, sans-serif",
-
         textTransform: "capitalize",
       }}
     >
@@ -31,11 +30,11 @@ export default function Footer() {
               className="w-16 h-16 sm:w-20 sm:h-20 object-contain"
             />
             <div className="leading-tight text-center sm:text-left">
-              <h2 className="font-title text-[26px] sm:text-[32px] font-bold">
+              <h2 className="font-title text-[24px] sm:text-[28px] md:text-[32px] font-bold">
                 Khat Khazana
               </h2>
               <p
-                className="text-[18px] sm:text-[22px] -mt-0.5"
+                className="text-[18px] sm:text-[20px] md:text-[22px] -mt-0.5"
                 style={{ fontFamily: "'Ephesis', cursive", lineHeight: 1 }}
               >
                 Love 1st Letter
@@ -99,7 +98,7 @@ export default function Footer() {
                 <li>Email: info@example.com</li>
                 <li>Location: 123 Main St, City</li>
                 <li>Phone: +123 456 7890</li>
-                <li>Working Hours: Mon–Fri, 9am–6pm</li>
+                <li>Mon–Fri, 9am–6pm</li>
               </ul>
             </div>
 
